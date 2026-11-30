@@ -16,8 +16,8 @@ sources:
   - { media: "Android Authority", url: "https://www.androidauthority.com/smartphone-energy-label-3569518/", title: "What is the new EU smartphone energy label?" }
 faq:
   - { q: "Les smartphones pliants sont-ils concernés par l'étiquette énergie européenne ?", a: "Oui. Le règlement délégué (UE) 2023/1669 prévoit même des seuils de résistance aux chutes propres aux pliants, testés fermés puis entièrement déployés. Seuls les écrans enroulables et les téléphones à sécurité renforcée sont exclus." }
-  - { q: "Depuis quand cette étiquette est-elle obligatoire ?", a: "Depuis le vendredi 20 juin 2025, selon la Commission européenne, pour les smartphones, téléphones mobiles, téléphones sans fil et tablettes de 7 à 17,4 pouces mis sur le marché de l'Union européenne." }
-  - { q: "La classe de réparabilité tient-elle compte du prix des pièces détachées ?", a: "Non, à la différence de l'indice français de réparabilité. Selon Que Choisir, la classe européenne (de A à E) s'appuie sur la documentation, le démontage et l'accès aux pièces, sans intégrer leur coût." }
+  - { q: "Depuis quand cette étiquette est-elle obligatoire ?", a: "Depuis le vendredi 20 juin 2025, selon la Commission européenne. D'après l'article 1er du règlement 2023/1669, l'étiquette concerne les smartphones et les tablettes de 7 à 17,4 pouces mis sur le marché de l'Union européenne ; les téléphones mobiles non tactiles et les téléphones sans fil relèvent des seules exigences techniques du règlement 2023/1670." }
+  - { q: "La classe de réparabilité tient-elle compte du prix des pièces détachées ?", a: "Non, à la différence de l'indice français de réparabilité. La classe européenne va de A à E et s'appuie sur le démontage, les pièces détachées, les mises à jour et l'information sur la réparation, selon le règlement 2023/1669, sans intégrer le prix des pièces, précise Que Choisir." }
   - { q: "Où trouver plus de détails que ceux affichés sur l'étiquette ?", a: "Un QR code sur l'étiquette renvoie vers la fiche du modèle dans Eprel, la base de données publique de la Commission européenne, qui détaille notamment la capacité de la batterie et la durée de garantie." }
 ---
 
@@ -25,7 +25,7 @@ Depuis le vendredi 20 juin 2025, la plupart des smartphones vendus dans l'Union 
 
 ## Le règlement qui impose cette étiquette depuis juin 2025
 
-Le règlement délégué (UE) 2023/1669 fixe le contenu de l'étiquette, tandis que le règlement (UE) 2023/1670 fixe les exigences techniques minimales à respecter pour vendre l'appareil dans l'Union européenne. Les deux textes s'appliquent depuis le 20 juin 2025, selon la Commission européenne. Ils couvrent les smartphones, les téléphones mobiles non tactiles, les téléphones sans fil et les tablettes de 7 à 17,4 pouces ; seuls les écrans principaux enroulables, que l'utilisateur peut dérouler et rouler, et les téléphones conçus pour des communications à sécurité renforcée en sont exclus.
+Le règlement délégué (UE) 2023/1669 fixe le contenu de l'étiquette, tandis que le règlement (UE) 2023/1670 fixe les exigences techniques minimales à respecter pour vendre l'appareil dans l'Union européenne. Les deux textes s'appliquent depuis le 20 juin 2025, selon la Commission européenne. Les exigences techniques visent les smartphones, les téléphones mobiles non tactiles, les téléphones sans fil et les tablettes de 7 à 17,4 pouces, selon Android Authority, mais l'étiquette elle-même ne concerne que les smartphones et ces tablettes, d'après l'article 1er du règlement 2023/1669. En sont exclus les écrans principaux enroulables, que l'utilisateur peut dérouler et rouler, et les téléphones conçus pour des communications à sécurité renforcée.
 
 ## La classe d'efficacité énergétique, de A à G
 
@@ -45,15 +45,15 @@ Un smartphone pliant comme le [Samsung Galaxy Z Fold8 Ultra](/smartphone-pliant-
 
 ## L'indice de protection (IP) contre la poussière et l'eau
 
-L'étiquette reprend aussi l'indice IP annoncé par le fabricant. Dans le catalogue, le [Honor Magic V6](/smartphone-pliant-honor/magic-v6/) est certifié IP68 et IP69, le [Huawei Mate X7](/smartphone-pliant-huawei/mate-x7/) en IP58/IP59 et le Galaxy Z Fold8 Ultra en IP48 : des niveaux qui se retrouvent tels quels sur cette ligne de l'étiquette. Notre [lexique de l'indice IP](/actualites/indice-ip-smartphone/) détaille ce que chaque chiffre garantit réellement.
+L'étiquette affiche aussi un indice IP, mesuré sans coque de protection selon le règlement 2023/1669. Dans le catalogue, le [Honor Magic V6](/smartphone-pliant-honor/magic-v6/) est certifié IP68 et IP69, le [Huawei Mate X7](/smartphone-pliant-huawei/mate-x7/) en IP58/IP59 et le Galaxy Z Fold8 Ultra en IP48 : c'est ce type de niveau que reprend cette ligne de l'étiquette. Notre [lexique de l'indice IP](/actualites/indice-ip-smartphone/) détaille ce que chaque chiffre garantit réellement.
 
 ## Le nombre de cycles de charge avant 80 % de capacité
 
-Le règlement impose une batterie capable de supporter au moins 800 cycles complets de charge et de décharge en conservant 80 % de sa capacité initiale, selon la Commission européenne. Que Choisir indique que ce chiffre figure sur l'étiquette elle-même ; d'autres sources le présentent plutôt comme une exigence technique à retrouver sur la fiche produit en ligne. Notre [guide de l'autonomie des smartphones pliants](/smartphone-pliant-autonomie/) revient sur ce que la capacité d'une batterie dit, ou non, de son autonomie réelle au quotidien.
+Le règlement impose une batterie capable de supporter au moins 800 cycles complets de charge et de décharge en conservant 80 % de sa capacité initiale, selon la Commission européenne. Le nombre de cycles du modèle figure aussi sur l'étiquette, parmi les informations qu'elle doit afficher d'après le règlement 2023/1669, comme l'indique Que Choisir. Notre [guide de l'autonomie des smartphones pliants](/smartphone-pliant-autonomie/) revient sur ce que la capacité d'une batterie dit, ou non, de son autonomie réelle au quotidien.
 
 ## La classe de réparabilité, de A à E
 
-Première note de réparabilité obligatoire à l'échelle européenne pour ce type d'appareil, elle va de A à E et s'appuie sur la documentation disponible, la facilité de démontage et l'accès aux pièces détachées, selon Android Authority. **À retenir : contrairement à l'indice français de réparabilité, elle ne tient pas compte du prix des pièces**, précise Que Choisir. Le règlement impose par ailleurs des pièces critiques disponibles jusqu'à sept ans après l'arrêt des ventes et des mises à jour du système pendant au moins cinq ans, un plancher déjà dépassé par l'engagement de sept ans de Samsung sur ses Galaxy Z récents ou de Motorola sur le [Razr Fold](/smartphone-pliant-motorola-razr/razr-fold/).
+Cette note va de A à E, selon Android Authority. Elle agrège six critères d'après le règlement 2023/1669 : profondeur de démontage, type de fixations, outils nécessaires, pièces détachées, durée des mises à jour logicielles et information sur la réparation. **À retenir : contrairement à l'indice français de réparabilité, elle ne tient pas compte du prix des pièces**, précise Que Choisir. Les exigences techniques imposent par ailleurs des pièces détachées essentielles disponibles au moins sept ans après l'arrêt des ventes et des mises à jour du système pendant au moins cinq ans, selon la Commission européenne : un plancher déjà dépassé par l'engagement de sept ans de Samsung sur ses pliants récents, ou par les sept ans annoncés par Motorola sur le [Razr Fold](/smartphone-pliant-motorola-razr/razr-fold/).
 
 ## Le QR code vers la fiche européenne Eprel
 
@@ -61,4 +61,4 @@ Chaque étiquette affiche un QR code qui renvoie vers la fiche du modèle dans E
 
 ## Ce que l'étiquette ne couvre pas
 
-Deux catégories échappent à ces règles : les appareils à écran principal enroulable et les smartphones conçus pour des communications à sécurité renforcée, selon le règlement 2023/1669. La Commission doit réexaminer l'ensemble du dispositif au plus tard le 20 septembre 2027. D'ici là, cette étiquette reste le seul document standardisé qui permette de comparer deux smartphones, pliants ou non, sur des critères identiques plutôt que sur les seules fiches techniques de chaque fabricant.
+Deux catégories échappent à ces règles : les appareils à écran principal enroulable et les smartphones conçus pour des communications à sécurité renforcée, selon le règlement 2023/1669. La Commission doit réexaminer l'ensemble du dispositif au plus tard le 20 septembre 2027. D'ici là, cette étiquette offre un cadre standardisé pour comparer deux smartphones, pliants ou non, sur des critères identiques plutôt que sur les seules fiches techniques de chaque fabricant.
