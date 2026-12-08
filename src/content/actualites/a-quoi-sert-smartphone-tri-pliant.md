@@ -12,7 +12,6 @@ phones: [huawei-mate-xt]
 relatedTests: [/smartphone-pliant-huawei/mate-xt/]
 sources:
   - { media: "Huawei", url: "https://consumer.huawei.com/en/phones/mate-xt-ultimate-design/specs/", title: "HUAWEI Mate XT Ultimate Design - Caractéristiques" }
-  - { media: "Clubic", url: "https://www.clubic.com/537779-huawei-mate-xt-ultimate-design.html", title: "Huawei Mate XT Ultimate Design" }
   - { media: "Clubic", url: "https://www.clubic.com/actualite-605059-samsung-abandonne-deja-son-galaxy-z-trifold.html", title: "Samsung abandonne déjà son Galaxy Z TriFold" }
   - { media: "TechRadar France", url: "https://global.techradar.com/fr-fr/phones/samsung-galaxy-phones/samsung-abandonne-deja-son-galaxy-z-trifold-et-personne-nest-vraiment-surpris", title: "Samsung abandonne déjà son Galaxy Z TriFold et personne n'est vraiment surpris" }
 ---
@@ -29,15 +28,15 @@ Le Huawei Mate XT Ultimate Design change d'usage selon le nombre de panneaux ouv
 
 ## Combien coûte un tri-pliant et quelle est son autonomie ?
 
-Le Huawei Mate XT Ultimate Design a été lancé en Europe en février 2025 à 3 499 € dans sa seule configuration de 16 Go de mémoire vive et 1 To de stockage, selon Clubic. Il embarque une batterie de 5 600 mAh chargée en 66 W filaire ou 50 W sans fil d'après la fiche Huawei. Pour comparer, le Samsung Galaxy Z TriFold, présenté en Corée du Sud en décembre 2025, affichait une batterie de capacité équivalente avec une charge limitée à 45 W filaire.
+Le Huawei Mate XT Ultimate Design a été lancé en Europe en février 2025 à 3 499 €, en version 16 Go de mémoire vive et 1 To de stockage. Il embarque une batterie de 5 600 mAh chargée en 66 W filaire ou 50 W sans fil d'après la fiche Huawei. Pour comparer, le Samsung Galaxy Z TriFold, présenté en Corée du Sud en décembre 2025, affichait une batterie de capacité équivalente avec une charge limitée à 45 W filaire.
 
 ## Pourquoi le Galaxy Z TriFold n'est-il pas vendu en France ?
 
-Samsung n'a jamais commercialisé le Galaxy Z TriFold en France ni ailleurs en Europe : l'appareil est resté réservé à la Corée du Sud, puis brièvement aux États-Unis. Selon Clubic et TechRadar France, Samsung a confirmé à Bloomberg l'arrêt de sa production après seulement quelques mois de commercialisation, invoquant des coûts de fabrication trop élevés pour un modèle vendu 2 899 dollars aux États-Unis. Les rares exemplaires disponibles en France passent donc uniquement par des importateurs, sans garantie constructeur locale.
+Samsung n'a jamais commercialisé le Galaxy Z TriFold en France ni ailleurs en Europe : selon TechRadar France, sa distribution s'est limitée à la Corée du Sud, à la Chine, à Singapour, aux Émirats arabes unis et aux États-Unis. Clubic et TechRadar France rapportent qu'un porte-parole de Samsung a confirmé à Bloomberg l'arrêt de la commercialisation après environ trois mois ; la marque parle d'un modèle « lancé comme un appareil ultra-premium en quantités limitées », tandis que les deux médias mettent en cause le coût de fabrication d'un appareil vendu 2 899 dollars aux États-Unis. Les rares exemplaires disponibles en France passent donc uniquement par des importateurs, sans garantie constructeur locale.
 
 ## Un tri-pliant fonctionne-t-il comme un smartphone classique ?
 
-Pas tout à fait pour le Mate XT : en raison des sanctions américaines visant Huawei, l'appareil fonctionne sans services Google. Ni Play Store, ni Gmail, ni Google Maps en version native : les applications passent par la boutique AppGallery de Huawei, et le téléphone ne gère pas la 5G. Le Galaxy Z TriFold, à l'inverse, conservait les services Google et une certification IP48, deux points sur lesquels il corrigeait les lacunes du Mate XT avant l'arrêt de sa commercialisation.
+Pas tout à fait pour le Mate XT : en raison des sanctions américaines visant Huawei, l'appareil fonctionne sans services Google. Ni Play Store, ni Gmail, ni Google Maps en version native : les applications passent par la boutique AppGallery de Huawei, et la fiche internationale de Huawei ne liste que des bandes 4G, 3G et 2G, sans 5G. Le Galaxy Z TriFold, à l'inverse, conservait les services Google et une certification IP48, deux points sur lesquels il corrigeait les lacunes du Mate XT avant l'arrêt de sa commercialisation.
 
 ## À qui s'adresse vraiment un smartphone tri-pliant ?
 
@@ -49,4 +48,4 @@ Huawei a déjà présenté en Chine deux générations suivantes du Mate XT, san
 
 ## Ce qu'il faut retenir pour choisir
 
-Le tri-pliant reste un format de niche : un seul modèle, le Huawei Mate XT Ultimate Design, est vendu officiellement en France, sans services Google ni 5G, pour 3 499 € au lancement. Le Galaxy Z TriFold de Samsung, qui aurait pu lui faire concurrence, n'a jamais quitté la Corée du Sud avant l'arrêt de sa production. Pour la majorité des acheteurs cherchant un grand écran pliant, un modèle au format livre du [comparatif des smartphones pliants](/) offre une diagonale proche sans ces compromis.
+Le tri-pliant reste un format de niche : un seul modèle, le Huawei Mate XT Ultimate Design, est vendu officiellement en France, sans services Google ni 5G, pour 3 499 € au lancement. Le Galaxy Z TriFold de Samsung, qui aurait pu lui faire concurrence, n'a jamais été vendu officiellement en Europe avant l'arrêt de sa commercialisation. Pour la majorité des acheteurs cherchant un grand écran pliant, un modèle au format livre du [comparatif des smartphones pliants](/) offre jusqu'à 8,1 pouces sans ces compromis.
