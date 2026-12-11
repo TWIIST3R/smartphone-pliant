@@ -1,6 +1,6 @@
 ---
 title: "Plus de mAh veut-il dire plus d'autonomie ?"
-description: "Non : l'écran, la puce et le logiciel comptent aussi. Le Honor Magic V6 (6 660 mAh) ne devance pas tout le catalogue ; l'iPhone Duo affiche 4 883 mAh."
+description: "Non : l'écran, la puce et le logiciel comptent aussi. Le Huawei Mate XT (5 600 mAh) est moins bien noté que le Galaxy Z Fold8 Ultra (5 000 mAh)."
 pubDate: 2026-12-11T13:46:00+01:00
 format: decryptage
 category: question
@@ -16,20 +16,20 @@ faq:
   - { q: "Une batterie de 4 000 mAh suffit-elle pour un usage courant ?", a: "Oui dans la plupart des cas : selon Anker, une capacité de 4 000 à 5 000 mAh convient à la majorité des utilisateurs, et seul un usage intensif (jeu, GPS, streaming prolongés) justifie de viser plus haut." }
   - { q: "Pourquoi l'écran pèse-t-il autant sur l'autonomie d'un smartphone ?", a: "Parce que c'est le composant qui consomme le plus, selon Test-Achats, qui désigne l'éclairage de l'écran comme le principal poste de consommation d'énergie, devant le processeur ou les connexions réseau." }
   - { q: "Le mode sombre économise-t-il vraiment la batterie ?", a: "Seulement sur un écran AMOLED, d'après Test-Achats : les pixels noirs n'émettent alors pas de lumière. Sur un écran LCD, la consommation ne change pas, puisque la dalle éclaire aussi les pixels noirs." }
-  - { q: "Pourquoi la capacité de la batterie de l'iPhone Duo n'était-elle pas connue au lancement ?", a: "Apple communique habituellement en heures d'autonomie, pas en mAh. Le chiffre de 4 883 mAh n'a été confirmé qu'en octobre 2026, via une fiche énergétique européenne repérée par la presse, selon Consomac." }
+  - { q: "Pourquoi la capacité de la batterie de l'iPhone Duo n'était-elle pas connue au lancement ?", a: "Apple n'a communiqué, au lancement, que des durées en heures, pas de capacité en mAh. Le chiffre de 4 883 mAh n'a été révélé qu'en octobre 2026 par un document réglementaire d'Apple repéré par MacRumors, selon Consomac." }
 ---
 
 Pas forcément : la capacité en mAh indique la réserve d'énergie d'une batterie, pas ce que l'appareil en consomme réellement. Un écran plus grand ou plus lumineux, une puce moins efficace ou un logiciel mal optimisé peuvent faire tenir moins longtemps un smartphone à grosse batterie qu'un modèle mieux calibré avec une capacité plus modeste, comme le montrent plusieurs pliants du catalogue.
 
 ## Que mesure vraiment le mAh affiché sur une fiche technique ?
 
-Le mAh (milliampère-heure) décrit la quantité d'électricité que la batterie peut stocker, pas la durée d'utilisation qui en découle. Pour obtenir une autonomie, il faut diviser cette réserve par ce que l'appareil consomme en continu, et cette consommation varie énormément d'un modèle à l'autre. Anker le résume ainsi : une capacité élevée « ne signifie donc pas toujours une meilleure autonomie ». Le site cite l'exemple d'un iPhone qui peut tenir aussi longtemps qu'un concurrent Android équipé d'une batterie plus grosse, grâce à une meilleure intégration entre la puce et le système.
+Le mAh (milliampère-heure) décrit la quantité d'électricité que la batterie peut stocker, pas la durée d'utilisation qui en découle. Pour obtenir une autonomie, il faut diviser cette réserve par ce que l'appareil consomme en continu, et cette consommation varie énormément d'un modèle à l'autre. Anker le résume ainsi : une capacité élevée « ne signifie donc pas toujours une meilleure autonomie ». Le site souligne qu'un iPhone peut offrir une bonne autonomie avec une capacité inférieure à celle d'un concurrent Android, grâce à l'intégration entre le matériel et iOS, tout en précisant que certains Android de 5 000 mAh font mieux.
 
 ## Écran, puce et logiciel : les vrais postes de consommation
 
 Avant la capacité de la batterie, ce qui détermine l'autonomie au quotidien, c'est ce qui tourne dessus. Selon Test-Achats, « le principal poste de consommation est l'éclairage de l'écran » : plus la dalle est grande, lumineuse ou sollicitée longtemps, plus elle pèse sur la batterie, bien avant le processeur, les connexions réseau ou l'appareil photo. L'association pointe aussi une nuance utile sur le mode sombre : il réduit la consommation sur un écran AMOLED, puisque les pixels noirs n'émettent pas de lumière, mais ne change rien sur un écran LCD, qui éclaire la dalle entière quelle que soit la couleur affichée.
 
-Sur un smartphone pliant, cette question se pose deux fois : l'écran intérieur, plus grand, consomme davantage qu'un écran classique, tandis que l'écran externe, plus petit, permet d'économiser la batterie pour les usages courts (notifications, photo, réponse rapide). C'est tout l'enjeu de l'écran externe mis en avant par la plupart des fabricants de pliants au format livre.
+Sur un smartphone pliant, cette question se pose deux fois : l'écran intérieur, plus grand, consomme davantage qu'un écran classique, tandis que l'écran externe, plus petit, permet d'économiser la batterie pour les usages courts (notifications, photo, réponse rapide). C'est tout l'enjeu de l'écran externe, dont les dix pliants au format livre du catalogue sont tous équipés.
 
 ## Dans le catalogue des pliants, la capacité ne classe pas tout
 
@@ -43,13 +43,13 @@ Les fiches techniques des pliants vendus en France illustrent bien ce décalage 
 | Samsung Galaxy Z Fold8 Ultra | 5 000 mAh | 8,3 |
 | Samsung Galaxy Z Fold7 | 4 400 mAh | 7,2 |
 
-Le [Honor Magic V6](/smartphone-pliant-honor/magic-v6/) et le Motorola Razr Fold dominent largement sur la capacité comme sur la note, ce qui confirme qu'une grosse batterie aide bien, toutes choses égales par ailleurs. Mais le Huawei Mate XT Ultimate Design, un tri-pliant doté de deux écrans supplémentaires à alimenter (jusqu'à 10,2 pouces déplié), reste moins bien noté que le Galaxy Z Fold8 Ultra malgré 600 mAh de plus : sa batterie, plus grosse, doit aussi couvrir une surface d'affichage nettement plus grande. **À retenir : comparer deux pliants sur leur seule capacité en mAh ne dit rien de la taille des écrans qu'elle doit alimenter.**
+Le [Honor Magic V6](/smartphone-pliant-honor/magic-v6/) et le Motorola Razr Fold dominent largement sur la capacité comme sur la note, ce qui montre qu'une grosse batterie peut aider, toutes choses égales par ailleurs. Mais le Huawei Mate XT Ultimate Design, un tri-pliant dont l'unique dalle se déploie jusqu'à 10,2 pouces sur trois volets, reste moins bien noté que le Galaxy Z Fold8 Ultra malgré 600 mAh de plus : sa batterie, plus grosse, doit aussi couvrir une surface d'affichage nettement plus grande. **À retenir : comparer deux pliants sur leur seule capacité en mAh ne dit rien de la taille des écrans qu'elle doit alimenter.**
 
 ## L'iPhone Duo : une capacité enfin connue, une autonomie pensée autrement
 
-L'iPhone Duo a longtemps illustré à sa façon cette indifférence au mAh affiché : Apple n'a communiqué, au lancement, que des durées en heures de lecture vidéo (44 heures sur l'écran externe, 31 heures sur l'écran intérieur) et une estimation de 24 heures en usage mixte, sans donner la capacité de sa double batterie. Ce n'est qu'en octobre 2026 qu'une fiche énergétique européenne, repérée par la presse spécialisée, a confirmé une capacité totale de 4 883 mAh, selon Consomac. Un chiffre inférieur à celui du Honor Magic V6 ou du Motorola Razr Fold, pour des durées d'usage qu'Apple présente comme comparables grâce à sa puce A20 Pro et à l'optimisation d'iOS 27 entre les deux écrans.
+L'iPhone Duo a longtemps illustré à sa façon cette indifférence au mAh affiché : Apple n'a communiqué, au lancement, que des durées en heures de lecture vidéo (44 heures sur l'écran externe, 31 heures sur l'écran intérieur) et une estimation de 24 heures en usage mixte, sans donner la capacité de sa double batterie. Ce n'est qu'en octobre 2026 qu'un document réglementaire publié par Apple, repéré par MacRumors, a révélé une capacité totale de 4 883 mAh, somme de deux batteries, selon Consomac. Un chiffre inférieur à celui du Honor Magic V6 ou du Motorola Razr Fold, pour des durées qu'Apple annonce sans les comparer à celles d'un concurrent, et qu'aucune mesure indépendante n'a encore vérifiées.
 
-Cet exemple résume bien la limite du mAh comme seul repère : deux appareils peuvent revendiquer une autonomie proche avec des capacités très différentes, selon ce que chaque marque a optimisé en face.
+Cet exemple résume bien la limite du mAh comme seul repère : la capacité affichée ne dit rien, à elle seule, de ce que chaque marque a optimisé en face.
 
 ## Ce qu'il faut regarder en plus du mAh avant d'acheter
 
