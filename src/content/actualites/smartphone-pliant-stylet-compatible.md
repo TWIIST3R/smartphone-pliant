@@ -13,18 +13,19 @@ sources:
   - { media: "LesMobiles.com", url: "https://www.lesmobiles.com/actualite/galaxy-z-fold8-et-fold8-ultra-sans-s-pen-samsung-promet-d-y-reflechir-sans-calendrier", title: "Galaxy Z Fold8 et Fold8 Ultra sans S Pen : Samsung promet d'y réfléchir, sans calendrier" }
   - { media: "Honor France", url: "https://www.honor.com/fr/accessories/honor-magic-pen/buy/", title: "HONOR Magic-Pen" }
   - { media: "MacRumors", url: "https://www.macrumors.com/2026/10/21/iphone-duo-apple-pencil-support-ios-27-2/", title: "iPhone Duo Supports Apple Pencil Starting With iOS 27.2" }
-cover: { src: "./images/smartphone-pliant-stylet-compatible.webp", alt: "Illustration générée par IA : une main qui tient un stylet générique au-dessus d'un smartphone pliant entrouvert posé sur un bureau, écran intérieur éclairé, ambiance de bureau minimaliste", credit: "Illustration générée par IA (OpenAI)", kind: illustration-ia }
+  - { media: "9to5Mac", url: "https://9to5mac.com/2026/10/26/apple-releases-ios-27-2-heres-whats-new/", title: "Apple releases iOS 27.2, here’s what’s new" }
+cover: { src: "./images/smartphone-pliant-stylet-compatible.webp", alt: "Illustration générée par IA : une main qui tient un stylet générique au-dessus d'un smartphone pliant largement ouvert posé sur un bureau, écran intérieur éclairé, ambiance de bureau minimaliste", credit: "Illustration générée par IA (OpenAI)", kind: illustration-ia }
 faq:
-  - { q: "Quels smartphones pliants acceptent un stylet en 2026 ?", a: "D'après les pages officielles des marques, le Honor Magic V6 (Magic-Pen vendu à part), le Motorola Razr Fold (Moto Pen Ultra inclus) et l'iPhone Duo depuis iOS 27.2 (Apple Pencil USB-C vendu à part) acceptent un stylet. Les Galaxy Z Fold7, Fold8 et Fold8 Ultra n'en acceptent plus, selon Samsung." }
+  - { q: "Quels smartphones pliants acceptent un stylet en 2026 ?", a: "D'après les pages officielles des marques et la presse spécialisée, le Honor Magic V6 (Magic-Pen vendu à part), le Motorola Razr Fold (Moto Pen Ultra inclus) et l'iPhone Duo depuis iOS 27.2 (Apple Pencil USB-C vendu à part) acceptent un stylet. Les Galaxy Z Fold7, Fold8 et Fold8 Ultra n'en acceptent plus, selon Samsung." }
   - { q: "Pourquoi le Galaxy Z Fold8 Ultra n'accepte-t-il plus le S Pen ?", a: "Samsung a retiré la couche digitiseur qui détecte le stylet pour affiner le châssis, selon LesMobiles.com. Un vice-président de Samsung dit que la marque continue d'explorer des technologies pour la réintégrer dans un format fin, sans donner de calendrier." }
-  - { q: "Peut-on utiliser l'Apple Pencil Pro sur l'iPhone Duo ?", a: "Non. Selon MacRumors, l'iPhone Duo ne fonctionne qu'avec l'Apple Pencil USB-C ; les Apple Pencil 1, 2 et Pro, qui se jumellent par aimant, ne sont pas compatibles." }
+  - { q: "Peut-on utiliser l'Apple Pencil Pro sur l'iPhone Duo ?", a: "Non. Selon MacRumors, l'iPhone Duo ne fonctionne qu'avec l'Apple Pencil USB-C ; l'Apple Pencil Pro et les autres modèles de la gamme ne sont pas pris en charge, selon 9to5Mac." }
 ---
 
 Non : la compatibilité avec un stylet varie fortement d'un smartphone pliant à l'autre, et elle évolue vite. Les Galaxy Z Fold7, Fold8 et Fold8 Ultra ont abandonné le S Pen, contrairement aux précédents Fold3 à Fold6, selon Samsung. À l'inverse, le Honor Magic V6 accepte un Magic-Pen vendu à part, le Motorola Razr Fold inclut un stylet dans sa boîte, et l'iPhone Duo a gagné l'Apple Pencil USB-C après son lancement, via une mise à jour iOS.
 
 ## Faux : aucun smartphone pliant n'accepte de stylet
 
-C'est l'idée reçue la plus simple à démonter : plusieurs pliants du marché français acceptent bel et bien un stylet, chacun avec sa propre solution. Le [Honor Magic V6](/smartphone-pliant-honor/magic-v6/) fonctionne avec le Magic-Pen, le [Motorola Razr Fold](/smartphone-pliant-motorola-razr/razr-fold/) est livré avec son Moto Pen Ultra dans la boîte, et l'[iPhone Duo](/iphone-pliable/iphone-duo/) reconnaît l'Apple Pencil USB-C depuis une mise à jour logicielle. Seuls les derniers Galaxy Z Fold en sont aujourd'hui dépourvus.
+C'est l'idée reçue la plus simple à démonter : plusieurs pliants du marché français acceptent bel et bien un stylet, chacun avec sa propre solution. Le [Honor Magic V6](/smartphone-pliant-honor/magic-v6/) fonctionne avec le Magic-Pen, le [Motorola Razr Fold](/smartphone-pliant-motorola-razr/razr-fold/) est livré avec son Moto Pen Ultra dans la boîte, et l'[iPhone Duo](/iphone-pliable/iphone-duo/) reconnaît l'Apple Pencil USB-C depuis une mise à jour logicielle. Les derniers Galaxy Z Fold, eux, n'acceptent plus de stylet.
 
 ## Vrai : les Galaxy Z Fold7, Fold8 et Fold8 Ultra ont abandonné le S Pen
 
@@ -40,11 +41,11 @@ Seul modèle du catalogue à inclure son stylet sans surcoût, le Razr Fold est 
 
 ## Plutôt faux : l'iPhone Duo est né compatible avec l'Apple Pencil
 
-Au lancement en octobre 2026, l'iPhone Duo n'acceptait aucun stylet. Selon MacRumors, la prise en charge de l'Apple Pencil est arrivée avec la mise à jour iOS 27.2, plusieurs semaines après la sortie commerciale de l'appareil, et uniquement pour le modèle Apple Pencil USB-C. Les Apple Pencil 1, 2 et Pro, qui se jumellent par aimant, restent incompatibles : l'Apple Pencil USB-C doit être relié par câble pour s'appairer, même s'il peut se fixer magnétiquement sur la charnière pour le rangement, sans s'y recharger. Une fois jumelé, il permet de dessiner, annoter et faire défiler dans les applications compatibles, sur l'écran intérieur comme sur l'écran extérieur. Pour un acheteur pressé de dessiner dès le déballage, l'attente aura donc duré plusieurs semaines après la sortie du 23 octobre.
+Au lancement en octobre 2026, l'iPhone Duo n'acceptait aucun stylet. Selon MacRumors, la prise en charge de l'Apple Pencil est arrivée avec la mise à jour iOS 27.2, publiée le 26 octobre 2026 d'après 9to5Mac, soit trois jours après la sortie commerciale de l'appareil, et uniquement pour le modèle Apple Pencil USB-C. L'Apple Pencil Pro et les autres modèles de la gamme ne sont pas pris en charge, précise le même site. Une fois jumelé, il permet de dessiner, annoter et faire défiler dans les applications compatibles, sur l'écran intérieur comme sur l'écran extérieur. Pour un acheteur pressé de dessiner dès le déballage, l'attente n'aura donc duré que trois jours après la sortie du 23 octobre.
 
 ## Vrai : les stylets ne sont pas interchangeables d'une marque à l'autre
 
-Chaque solution reste propriétaire. Le Magic-Pen de Honor ne fonctionne qu'avec les Magic V2 à V6 de la marque ; l'Apple Pencil USB-C ne s'appaire qu'avec l'iPhone Duo, à l'exclusion des autres Apple Pencil ; et aucun stylet tiers n'est annoncé comme compatible avec le S Pen des anciens Galaxy Z Fold. Vérifier le modèle exact de stylet avant un achat reste indispensable.
+Chaque solution reste propriétaire. Le Magic-Pen de Honor ne fonctionne qu'avec les Magic V2, V2 RSR, V3, V5 et V6 de la marque ; chez Apple, seul l'Apple Pencil USB-C est reconnu par l'iPhone Duo, à l'exclusion des autres Apple Pencil. Vérifier le modèle exact de stylet avant un achat reste indispensable.
 
 **À retenir** : la compatibilité stylet ne suit ni le prix ni l'ancienneté d'un smartphone pliant. Elle dépend d'un choix technique propre à chaque génération et à chaque marque, qui peut aussi bien disparaître (Samsung) qu'apparaître après coup (Apple). Pour un usage régulier de prise de notes, le Razr Fold reste le seul à inclure son stylet sans frais supplémentaire.
 
